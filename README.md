@@ -46,6 +46,10 @@ scripts/ci.sh                           # every CI gate: tests, content validato
 Content is authored in [`content/`](content/README.md) and packed into the app at build time. Crisis lines are in
 [`content/v1/helplines.json`](content/v1/helplines.json): corrections are very welcome. Please open an issue with a link to the line's official source.
 
+## Support
+
+Starfolk is free, with no ads and no tracking. If it's useful to you, you can support its development on [GitHub Sponsors](https://github.com/sponsors/ukpratik). Starring the repo or telling a friend about it helps too.
+
 ## Licence
 Code: GPL-3.0-or-later ([LICENSE](LICENSE)). Written content: CC BY-NC-ND 4.0 ([content/LICENSE](content/LICENSE)).
 See [NOTICE](NOTICE).
